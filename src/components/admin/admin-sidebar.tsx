@@ -51,8 +51,7 @@ export function AdminSidebar() {
   return (
     <>
       <div className="border-b bg-secondary">
-        <div className="site-container flex items-center justify-between py-3">
-          <p className="font-semibold">Administration</p>
+        <div className="site-container flex items-center justify-end py-3">
           <Dialog>
             <DialogTrigger asChild>
               <button
@@ -73,11 +72,6 @@ export function AdminSidebar() {
           </Dialog>
         </div>
       </div>
-      <aside className="site-container hidden py-6 lg:block">
-        <nav aria-label="Administration">
-          <NavigationLinks />
-        </nav>
-      </aside>
     </>
   );
 }
